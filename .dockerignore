@@ -1,0 +1,6 @@
+.local/
+.git/
+docs/
+tests/
+*.log
+.env

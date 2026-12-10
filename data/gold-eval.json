@@ -1,0 +1,22 @@
+[
+  { "external_id": "cninfo_catl_2026_perf", "event_key": "E_CATL_PERF", "entities": ["e_catl"], "is_noise": false, "is_reprint": false },
+  { "external_id": "sina_catl_flash_01", "event_key": "E_CATL_PERF", "entities": ["e_catl"], "is_noise": false, "is_reprint": false },
+  { "external_id": "em_catl_reprint_01", "event_key": "E_CATL_PERF", "entities": ["e_catl"], "is_noise": false, "is_reprint": true },
+  { "external_id": "cninfo_byd_2026_perf", "event_key": "E_BYD_PERF", "entities": ["e_byd"], "is_noise": false, "is_reprint": false },
+  { "external_id": "em_byd_flash_01", "event_key": "E_BYD_PERF", "entities": ["e_byd"], "is_noise": false, "is_reprint": false },
+  { "external_id": "sec_nvda_8k_2026", "event_key": "E_NVDA_Q", "entities": ["e_nvda"], "is_noise": false, "is_reprint": false },
+  { "external_id": "sina_nvda_01", "event_key": "E_NVDA_Q", "entities": ["e_nvda"], "is_noise": false, "is_reprint": false },
+  { "external_id": "gov_pv_policy_2026", "event_key": "E_PV_POLICY", "entities": ["org_miit", "sec_pv"], "is_noise": false, "is_reprint": false },
+  { "external_id": "em_pv_policy_01", "event_key": "E_PV_POLICY", "entities": ["org_miit", "sec_pv"], "is_noise": false, "is_reprint": false },
+  { "external_id": "sina_fed_fomc_01", "event_key": "E_FED_FOMC", "entities": ["org_fed"], "is_noise": false, "is_reprint": false },
+  { "external_id": "em_fed_fomc_02", "event_key": "E_FED_FOMC", "entities": ["org_fed"], "is_noise": false, "is_reprint": false },
+  { "external_id": "pboc_omo_2026", "event_key": "E_PBOC_OMO", "entities": ["org_pboc"], "is_noise": false, "is_reprint": false },
+  { "external_id": "cninfo_moutai_buyback_2026", "event_key": "E_MOUTAI_BUYBACK", "entities": ["e_moutai"], "is_noise": false, "is_reprint": false },
+  { "external_id": "sina_moutai_buyback_01", "event_key": "E_MOUTAI_BUYBACK", "entities": ["e_moutai"], "is_noise": false, "is_reprint": false },
+  { "external_id": "sina_tencent_buyback_01", "event_key": "E_TENCENT_BUYBACK", "entities": ["e_tencent"], "is_noise": false, "is_reprint": false },
+  { "external_id": "cninfo_smic_capex_2026", "event_key": "E_SMIC_UTIL", "entities": ["e_smic"], "is_noise": false, "is_reprint": false },
+  { "external_id": "cninfo_hengrui_fda_2026", "event_key": "E_HENGRUI_ADC", "entities": ["e_hengrui"], "is_noise": false, "is_reprint": false },
+  { "external_id": "cninfo_csrc_warning_2026", "event_key": "E_CSRC_CASE", "entities": ["org_csrc"], "is_noise": false, "is_reprint": false },
+  { "external_id": "sina_xiaomi_ev_2026", "event_key": "E_XIAOMI_EV", "entities": ["e_xiaomi"], "is_noise": false, "is_reprint": false },
+  { "external_id": "em_nonfin_ad_noise", "event_key": null, "entities": [], "is_noise": true, "is_reprint": false }
+]

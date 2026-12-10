@@ -1,0 +1,684 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <title>金融 AI HOT · 系统架构、视觉设计与分阶段开发计划书 (v2.1)</title>
+  <style>
+    @page {
+      size: A4;
+      margin: 15mm 14mm;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Inter", "HarmonyOS Sans SC", "MiSans", "PingFang SC", "Microsoft YaHei", sans-serif;
+      color: #141413;
+      background: #F7F7F5;
+      font-size: 13px;
+      line-height: 1.65;
+      font-variant-numeric: tabular-nums;
+    }
+    .mono {
+      font-family: "JetBrains Mono", "SFMono-Regular", Consolas, monospace;
+      font-variant-numeric: tabular-nums;
+    }
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 24px 20px 48px;
+    }
+    .sheet {
+      background: #FFFFFF;
+      border: 1px solid #E6E4DD;
+      border-radius: 16px;
+      padding: 36px 40px;
+    }
+    .hero {
+      background: #141413;
+      color: #F7F7F5;
+      padding: 34px 36px;
+      border-radius: 14px;
+      margin-bottom: 26px;
+      page-break-inside: avoid;
+    }
+    .hero-tag {
+      display: inline-block;
+      border: 1px solid rgba(255,255,255,0.22);
+      color: #D4D2C9;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.4px;
+      margin-bottom: 12px;
+    }
+    .hero h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: -0.3px;
+    }
+    .hero p {
+      margin: 0;
+      color: #A6A49B;
+      font-size: 14px;
+    }
+    .hero-meta {
+      margin-top: 22px;
+      padding-top: 16px;
+      border-top: 1px solid rgba(255,255,255,0.12);
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      font-size: 11.5px;
+      color: #8C897F;
+    }
+    .hero-meta strong {
+      display: block;
+      color: #F2F3F5;
+      font-size: 13px;
+      font-weight: 600;
+      margin-top: 3px;
+    }
+    h2 {
+      font-size: 17.5px;
+      color: #141413;
+      border-bottom: 1px solid #E6E4DD;
+      padding-bottom: 8px;
+      margin: 30px 0 14px;
+      letter-spacing: -0.2px;
+      page-break-after: avoid;
+    }
+    h3 {
+      font-size: 14px;
+      color: #141413;
+      margin: 18px 0 8px;
+      page-break-after: avoid;
+    }
+    p { margin: 6px 0 10px; color: #57554E; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 10px 0 18px;
+      font-size: 12.2px;
+    }
+    th, td {
+      border-bottom: 1px solid #E6E4DD;
+      padding: 9px 10px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background: #F7F7F5;
+      color: #141413;
+      font-weight: 600;
+      border-top: 1px solid #E6E4DD;
+    }
+    .callout {
+      background: #F7F7F5;
+      border: 1px solid #E6E4DD;
+      border-left: 3px solid #141413;
+      border-radius: 10px;
+      padding: 13px 16px;
+      margin: 14px 0;
+      page-break-inside: avoid;
+    }
+    .callout-title {
+      font-weight: 700;
+      color: #141413;
+      margin-bottom: 4px;
+    }
+
+    /* Swatch Grid */
+    .swatch-section {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin: 12px 0 18px;
+    }
+    .palette-card {
+      border: 1px solid #E6E4DD;
+      border-radius: 12px;
+      padding: 16px;
+      page-break-inside: avoid;
+    }
+    .palette-card.light {
+      background: #F7F7F5;
+      color: #141413;
+    }
+    .palette-card.dark {
+      background: #0B0C0E;
+      border-color: #232730;
+      color: #F2F3F5;
+    }
+    .palette-title {
+      font-weight: 700;
+      font-size: 13.5px;
+      margin-bottom: 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .swatch-list {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+    }
+    .swatch {
+      border-radius: 8px;
+      overflow: hidden;
+      border: 1px solid rgba(128,128,128,0.18);
+      font-size: 11px;
+    }
+    .swatch-color {
+      height: 34px;
+    }
+    .swatch-info {
+      padding: 5px 7px;
+      background: rgba(255,255,255,0.92);
+      color: #141413;
+    }
+    .palette-card.dark .swatch-info {
+      background: #121418;
+      color: #F2F3F5;
+    }
+    .swatch-hex {
+      font-family: "JetBrains Mono", Consolas, monospace;
+      font-size: 10.5px;
+      opacity: 0.72;
+    }
+    .semantic-row {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 8px;
+      margin: 10px 0 18px;
+      page-break-inside: avoid;
+    }
+    .sem-pill-box {
+      border: 1px solid #E6E4DD;
+      border-radius: 10px;
+      padding: 10px;
+      background: #FFFFFF;
+      text-align: center;
+    }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 2px 8px;
+      border-radius: 6px;
+      font-size: 11.5px;
+      font-weight: 600;
+    }
+
+    /* Live UI Mockup Preview */
+    .mockup-frame {
+      border: 1px solid #E6E4DD;
+      border-radius: 14px;
+      overflow: hidden;
+      margin: 14px 0 22px;
+      background: #F7F7F5;
+      page-break-inside: avoid;
+    }
+    .mock-topbar {
+      height: 46px;
+      background: rgba(255,255,255,0.9);
+      border-bottom: 1px solid #E6E4DD;
+      padding: 0 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 12px;
+    }
+    .mock-brand {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 700;
+      color: #141413;
+    }
+    .mock-logo {
+      width: 22px;
+      height: 22px;
+      border-radius: 5px;
+      background: #141413;
+      color: #F7F7F5;
+      font-size: 11px;
+      display: grid;
+      place-items: center;
+      font-weight: 700;
+    }
+    .mock-nav {
+      display: flex;
+      gap: 18px;
+      color: #8C897F;
+    }
+    .mock-nav .active {
+      color: #141413;
+      font-weight: 600;
+      border-bottom: 2px solid #141413;
+      padding-bottom: 11px;
+      margin-bottom: -13px;
+    }
+    .mock-body {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      padding: 16px;
+    }
+    .mock-card {
+      background: #FFFFFF;
+      border: 1px solid #E6E4DD;
+      border-radius: 12px;
+      padding: 16px 18px;
+    }
+    .mock-card.dark-mode {
+      background: #121418;
+      border-color: #232730;
+      color: #F2F3F5;
+    }
+    .mock-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 11px;
+      color: #8C897F;
+      margin-bottom: 8px;
+    }
+    .mock-card.dark-mode .mock-meta { color: #636A78; }
+    .mock-title {
+      font-size: 14.5px;
+      font-weight: 650;
+      color: #141413;
+      margin-bottom: 6px;
+      line-height: 1.45;
+    }
+    .mock-card.dark-mode .mock-title { color: #F2F3F5; }
+    .mock-summary {
+      font-size: 12.2px;
+      color: #57554E;
+      margin-bottom: 11px;
+    }
+    .mock-card.dark-mode .mock-summary { color: #9BA1AE; }
+    .cite-sup {
+      color: #2563EB;
+      font-family: "JetBrains Mono", Consolas, monospace;
+      font-size: 10.5px;
+      font-weight: 600;
+      padding: 0 2px;
+    }
+    .mock-card.dark-mode .cite-sup { color: #60A5FA; }
+    .mock-quote-box {
+      background: #F7F7F5;
+      border-left: 2px solid #D97706;
+      padding: 7px 10px;
+      border-radius: 6px;
+      font-size: 11.5px;
+      color: #57554E;
+      margin-bottom: 10px;
+    }
+    .mock-card.dark-mode .mock-quote-box {
+      background: #1A1D23;
+      color: #9BA1AE;
+    }
+    .hl {
+      background: rgba(253, 230, 138, 0.72);
+      border-bottom: 1.5px solid #D97706;
+      color: #141413;
+      padding: 0 2px;
+    }
+    .mock-card.dark-mode .hl {
+      background: rgba(250, 204, 21, 0.22);
+      color: #FEF08A;
+    }
+    .mock-foot {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-top: 9px;
+      border-top: 1px solid #F0EFEA;
+      font-size: 11.5px;
+    }
+    .mock-card.dark-mode .mock-foot { border-top-color: #232730; }
+
+    /* Pipeline Grid */
+    .pipeline {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      margin: 14px 0;
+    }
+    .step-card {
+      border: 1px solid #E6E4DD;
+      border-radius: 10px;
+      padding: 11px 12px;
+      background: #FFFFFF;
+      page-break-inside: avoid;
+    }
+    .step-card.gate {
+      border: 1.5px solid #D97706;
+      background: #FEF9EC;
+    }
+    .step-num {
+      display: inline-block;
+      background: #141413;
+      color: #F7F7F5;
+      font-size: 10.5px;
+      font-weight: 600;
+      padding: 1px 7px;
+      border-radius: 5px;
+      margin-bottom: 5px;
+    }
+    .step-card.gate .step-num {
+      background: #B45309;
+    }
+    .box-title {
+      font-weight: 700;
+      color: #141413;
+      margin-bottom: 3px;
+      font-size: 13px;
+    }
+    .badge-done {
+      display: inline-block;
+      background: #ECF8F3;
+      color: #157A54;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 6px;
+      font-size: 11px;
+    }
+    .badge-todo {
+      display: inline-block;
+      background: #F0EFEA;
+      color: #57554E;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 6px;
+      font-size: 11px;
+    }
+    pre {
+      background: #121418;
+      color: #E2E8F0;
+      padding: 14px 16px;
+      border-radius: 10px;
+      font-size: 11.5px;
+      line-height: 1.55;
+      overflow-x: auto;
+      page-break-inside: avoid;
+    }
+    ul { margin: 6px 0 12px; padding-left: 20px; color: #57554E; }
+    li { margin-bottom: 5px; }
+    strong { color: #141413; }
+    .palette-card.dark strong { color: #F2F3F5; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="sheet">
+      <div class="hero">
+        <div class="hero-tag">开发蓝图 · v2.1 正式版（含极简高级 UI 视觉与色彩规范）</div>
+        <h1>金融 AI HOT</h1>
+        <p>跨市场金融热点自动监测、多源事件聚簇、逐字证据链核验与每日早报出刊 Web 系统</p>
+        <div class="hero-meta">
+          <div>产品灵感<strong>aihot.news (AIHOT)</strong></div>
+          <div>视觉语言<strong>暖宣纸期刊 × 曜石终端</strong></div>
+          <div>覆盖市场<strong>A股 · 港美股 · 全球宏观</strong></div>
+          <div>技术底座<strong>Node 24 + SQLite + 通用LLM</strong></div>
+        </div>
+      </div>
+
+      <div class="callout">
+        <div class="callout-title">核心原则：无证据，不结论（Evidence Gate）</div>
+        <div>融合 <strong>aihot.news</strong> 的高信噪比热点榜与每日自动早报体验，并为金融场景建立硬核防幻觉闸门：每一句结论、每一个财务数字均须在原文快照中通过字符偏移定位与数值核验，点击角标 <span class="cite-sup">[1]</span> 即刻高亮原文出处。</div>
+      </div>
+
+      <h2>一、 极简高级 UI 与色彩搭配设计方案（核心视觉规范）</h2>
+      <p>遵循 <strong>「90% 静谧中性灰白/碳黑 + 8% 精密发丝线与墨色层级 + 2% 克制矿物金融语义色」</strong> 原则。彻底摒弃传统 ERP 左侧菜单栏与花哨渐变紫，采用 <strong>56px 极简磨砂顶栏 + 居中非对称阅读布局 + 右侧滑出式证据抽屉</strong>，打造一线金融投研终端与顶级财经杂志的混合质感。</p>
+
+      <h3>1.1 双主题视觉色卡（亮色默认「暖宣纸」 / 暗色夜盘「曜石黑」）</h3>
+      <div class="swatch-section">
+        <div class="palette-card light">
+          <div class="palette-title">
+            <span>亮色主题 · 暖宣纸期刊风</span>
+            <span class="mono" style="font-size:11px;color:#8C897F;">Warm Paper (默认)</span>
+          </div>
+          <div class="swatch-list">
+            <div class="swatch"><div class="swatch-color" style="background:#F7F7F5;"></div><div class="swatch-info"><div>宣纸画布</div><div class="swatch-hex">#F7F7F5</div></div></div>
+            <div class="swatch"><div class="swatch-color" style="background:#FFFFFF;"></div><div class="swatch-info"><div>纯白卡片</div><div class="swatch-hex">#FFFFFF</div></div></div>
+            <div class="swatch"><div class="swatch-color" style="background:#F0EFEA;"></div><div class="swatch-info"><div>浅石底色</div><div class="swatch-hex">#F0EFEA</div></div></div>
+            <div class="swatch"><div class="swatch-color" style="background:#E6E4DD;"></div><div class="swatch-info"><div>发丝边线</div><div class="swatch-hex">#E6E4DD</div></div></div>
+            <div class="swatch"><div class="swatch-color" style="background:#141413;"></div><div class="swatch-info"><div>碳墨主字</div><div class="swatch-hex">#141413</div></div></div>
+            <div class="swatch"><div class="swatch-color" style="background:#2563EB;"></div><div class="swatch-info"><div>角标蓝</div><div class="swatch-hex">#2563EB</div></div></div>
+          </div>
+        </div>
+
+        <div class="palette-card dark">
+          <div class="palette-title">
+            <span>暗色主题 · 曜石夜盘终端</span>
+            <span class="mono" style="font-size:11px;color:#636A78;">Obsidian Dark</span>
+          </div>
+          <div class="swatch-list">
+            <div class="swatch"><div class="swatch-color" style="background:#0B0C0E;"></div><div class="swatch-info"><div>曜石画布</div><div class="swatch-hex">#0B0C0E</div></div></div>
+            <div class="swatch"><div class="swatch-color" style="background:#121418;"></div><div class="swatch-info"><div>石墨面板</div><div class="swatch-hex">#121418</div></div></div>
+            <div class="swatch"><div class="swatch-color" style="background:#1A1D23;"></div><div class="swatch-info"><div>胶囊底色</div><div class="swatch-hex">#1A1D23</div></div></div>
+            <div class="swatch"><div class="swatch-color" style="background:#232730;"></div><div class="swatch-info"><div>微光边线</div><div class="swatch-hex">#232730</div></div></div>
+            <div class="swatch"><div class="swatch-color" style="background:#F2F3F5;"></div><div class="swatch-info"><div>雾银主字</div><div class="swatch-hex">#F2F3F5</div></div></div>
+            <div class="swatch"><div class="swatch-color" style="background:#60A5FA;"></div><div class="swatch-info"><div>夜盘角标</div><div class="swatch-hex">#60A5FA</div></div></div>
+          </div>
+        </div>
+      </div>
+
+      <h3>1.2 低饱和矿物金融语义色（耐看克制 · 支持 A股红涨绿跌 / 国际绿涨红跌一键切换）</h3>
+      <div class="semantic-row">
+        <div class="sem-pill-box">
+          <span class="pill" style="background:#FDF2F0;color:#C23B2B;">▲ 利好 · 短期</span>
+          <div class="mono" style="font-size:10.5px;color:#8C897F;margin-top:6px;">矿物朱红 #C23B2B</div>
+        </div>
+        <div class="sem-pill-box">
+          <span class="pill" style="background:#ECF8F3;color:#157A54;">▼ 利空 · 中期</span>
+          <div class="mono" style="font-size:10.5px;color:#8C897F;margin-top:6px;">松石翠绿 #157A54</div>
+        </div>
+        <div class="sem-pill-box">
+          <span class="pill" style="background:#F1F3F5;color:#5C6470;">● 中性 · 常规</span>
+          <div class="mono" style="font-size:10.5px;color:#8C897F;margin-top:6px;">青岩灰 #5C6470</div>
+        </div>
+        <div class="sem-pill-box">
+          <span class="pill" style="background:#141413;color:#FFFFFF;">官方披露 T1</span>
+          <div class="mono" style="font-size:10.5px;color:#8C897F;margin-top:6px;">曜石实底 #141413</div>
+        </div>
+        <div class="sem-pill-box">
+          <span class="pill" style="background:rgba(253,230,138,0.75);color:#141413;border-bottom:1.5px solid #D97706;">原文逐字高亮</span>
+          <div class="mono" style="font-size:10.5px;color:#8C897F;margin-top:6px;">暖羊皮黄 #FDE68A</div>
+        </div>
+      </div>
+
+      <h3>1.3 高保真界面局部预览（极简顶栏 + 亮/暗双模式事件卡片与原文证据）</h3>
+      <div class="mockup-frame">
+        <div class="mock-topbar">
+          <div class="mock-brand"><span class="mock-logo">FH</span> 金融 AI HOT</div>
+          <div class="mock-nav">
+            <span class="active">今日热榜</span>
+            <span>每日早报</span>
+            <span>观察池</span>
+            <span>控制台</span>
+          </div>
+          <div class="mono" style="font-size:11px;color:#8C897F;">⌘K 搜索 · ◐ 主题</div>
+        </div>
+        <div class="mock-body">
+          <!-- Light Card Preview -->
+          <div class="mock-card">
+            <div class="mock-meta">
+              <div>
+                <span class="pill" style="background:#141413;color:#FFF;font-size:10.5px;padding:1px 6px;">官方披露</span>
+                <span style="margin-left:5px;color:#57554E;">业绩预告 · A股</span>
+              </div>
+              <span class="mono">08:15 · 6篇/4源</span>
+            </div>
+            <div class="mock-title">宁德时代发布年度业绩预增公告，海外储能出货放量</div>
+            <div class="mock-summary">
+              公司预计归母净利润 520.0–550.0 亿元，同比增长 22%–28%，主要受益于海外储能订单交付提速<span class="cite-sup">[1]</span><span class="cite-sup">[2]</span>。
+            </div>
+            <div class="mock-quote-box">
+              <span class="mono" style="font-size:10px;color:#A16207;">[1] 巨潮资讯网 · 偏移 412–451 · 精确匹配 ✓</span><br/>
+              “……预计年度实现归母净利润<span class="hl">520.00亿元至550.00亿元，同比增长22%至28%</span>……”
+            </div>
+            <div class="mock-foot">
+              <div>
+                <span class="pill" style="background:#FDF2F0;color:#C23B2B;">▲ 利好 · 短期</span>
+                <span class="mono" style="font-size:11px;margin-left:6px;color:#57554E;">300750.SZ</span>
+              </div>
+              <span style="color:#8C897F;">展开证据链 →</span>
+            </div>
+          </div>
+
+          <!-- Dark Card Preview -->
+          <div class="mock-card dark-mode">
+            <div class="mock-meta">
+              <div>
+                <span class="pill" style="background:#E2E8F0;color:#0B0C0E;font-size:10.5px;padding:1px 6px;">官方披露</span>
+                <span style="margin-left:5px;color:#9BA1AE;">货币政策 · 全球宏观</span>
+              </div>
+              <span class="mono">03:00 · 11篇/5源</span>
+            </div>
+            <div class="mock-title">美联储维持联邦基金利率不变，点阵图释放温和降息信号</div>
+            <div class="mock-summary">
+              FOMC 一致投票维持基准利率区间不变，声明重申通胀正温和回落至 2% 目标区间<span class="cite-sup">[1]</span>。
+            </div>
+            <div class="mock-quote-box">
+              <span class="mono" style="font-size:10px;color:#FBBF24;">[1] 美联储 FOMC 声明 · 偏移 128–164 · 精确匹配 ✓</span><br/>
+              “……委员会决定<span class="hl">维持联邦基金利率目标区间不变</span>，并将持续评估后续通胀数据……”
+            </div>
+            <div class="mock-foot">
+              <div>
+                <span class="pill" style="background:rgba(148,163,184,0.14);color:#94A3B8;">● 中性 · 盘中</span>
+                <span class="mono" style="font-size:11px;margin-left:6px;color:#9BA1AE;">GLOBAL / US</span>
+              </div>
+              <span style="color:#60A5FA;">展开证据链 →</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <h2>二、 八步全自动数据处理流水线</h2>
+      <div class="pipeline">
+        <div class="step-card">
+          <span class="step-num">① collect</span>
+          <div class="box-title">增量采集与快照</div>
+          <div>抓取公告/政策/7×24快讯，保存不可变原文 .txt 快照与 SHA-1。</div>
+        </div>
+        <div class="step-card">
+          <span class="step-num">② dedup</span>
+          <div class="box-title">SimHash 去重</div>
+          <div>URL 归一化 + 64位 SimHash（汉明距离 ≤3 折叠转载稿）。</div>
+        </div>
+        <div class="step-card">
+          <span class="step-num">③ screen</span>
+          <div class="box-title">初筛与双重打分</div>
+          <div>借鉴 AIHOT：过滤水稿广告，评估金融重要度与热度。</div>
+        </div>
+        <div class="step-card">
+          <span class="step-num">④ entities</span>
+          <div class="box-title">混合实体识别</div>
+          <div>Aho-Corasick 自动机毫秒级召回股票代码/简称/机构。</div>
+        </div>
+        <div class="step-card">
+          <span class="step-num">⑤ cluster</span>
+          <div class="box-title">72h 增量聚簇</div>
+          <div>向量余弦 + 实体重合度 +「不同主体公司禁合并」硬约束。</div>
+        </div>
+        <div class="step-card">
+          <span class="step-num">⑥ understand</span>
+          <div class="box-title">事件结构化理解</div>
+          <div>提炼事件标题、18 类标签与核心结论（强制附逐字引文）。</div>
+        </div>
+        <div class="step-card gate">
+          <span class="step-num">⑦ evidence · 核心闸门</span>
+          <div class="box-title">逐字证据与数字核验</div>
+          <div>字符偏移定位 + 财务数字一致性核验，不通过一律拦截。</div>
+        </div>
+        <div class="step-card">
+          <span class="step-num">⑧ impact & brief</span>
+          <div class="box-title">影响链与早报出刊</div>
+          <div>推导利好/利空传导，自动汇编句句带 [1] 角标的每日早报。</div>
+        </div>
+      </div>
+
+      <h2>三、 分阶段开发路线图（M0 → M5，边说边做）</h2>
+      <table>
+        <thead>
+          <tr>
+            <th style="width:8%">阶段</th>
+            <th style="width:21%">里程碑名称</th>
+            <th style="width:41%">核心研发内容与工程交付</th>
+            <th style="width:20%">直观验收标准</th>
+            <th style="width:10%">状态</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>M0</strong></td>
+            <td>工程地基与配置中心</td>
+            <td>SQLite WAL 迁移引擎、FTS5 中文检索、通用大模型路由（含本地向量兜底）、跨市场种子词典、公网只读守卫</td>
+            <td>自动化单测全绿；Web 底座与模型设置页可启动交互</td>
+            <td><span class="badge-done">已完成</span></td>
+          </tr>
+          <tr>
+            <td><strong>M1</strong></td>
+            <td>多源采集与 SimHash 去重</td>
+            <td>全球 7×24 快讯 + 巨潮公告 + 政策库适配器 + 高仿真多源样本集；快照落盘；URL 归一化与 64位 SimHash 去重</td>
+            <td>一键采集拉取真实财经资讯、自动折叠转载并支持全文检索</td>
+            <td><span class="badge-todo">待开始</span></td>
+          </tr>
+          <tr>
+            <td><strong>M2</strong></td>
+            <td>实体自动机与事件聚簇</td>
+            <td>手写 Aho-Corasick 多模自动机词典召回；实现 72h 窗口增量聚类与「不同公司主体禁止合并」硬约束</td>
+            <td>碎片化多源报道自动聚合成高信噪比「事件卡片」并挂股票标</td>
+            <td><span class="badge-todo">待开始</span></td>
+          </tr>
+          <tr>
+            <td><strong>M3</strong></td>
+            <td>逐字证据闸门与影响链</td>
+            <td>事件理解抽取（LLM + 离线规则双引擎）、逐字/容错偏移定位器、财务数字一致性核验器、多空影响链推导</td>
+            <td>事件卡展示 [1][2] 证据角标；篡改数字或无依据结论 100% 拦截</td>
+            <td><span class="badge-todo">待开始</span></td>
+          </tr>
+          <tr>
+            <td><strong>M4</strong></td>
+            <td>极简高级 UI 与早报出刊</td>
+            <td>全面落地「暖宣纸/曜石黑」极简顶栏五大视图、右侧原文高亮抽屉、每日早报自动生成与合规词拦截、定时调度器</td>
+            <td>完整呈现简约高级金融终端与早报刊物体验，支持导出 Markdown</td>
+            <td><span class="badge-todo">待开始</span></td>
+          </tr>
+          <tr>
+            <td><strong>M5</strong></td>
+            <td>量化评估、Docker 与简历打磨</td>
+            <td>黄金测试集跑分面板（实体 F1 / 聚类 B³-F1 / 引用率）、Dockerfile 云端部署指南、面试级架构 README</td>
+            <td>内置算法评估报表可一键跑分；支持上云生成公开简历演示链接</td>
+            <td><span class="badge-todo">待开始</span></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>四、 工作区整洁目录规范</h2>
+      <pre>金融AI-HOT开发工作区/
+├─ app/          # 后端服务、多源采集器、八步流水线、早报引擎与量化评估模块 (Node 24 ESM)
+├─ data/         # 跨市场信源配置、18类事件定义、证券/机构词典、合规禁用词库与基准样本
+├─ web/          # 极简高级响应式前端（暖宣纸/曜石黑双主题 + 56px顶栏 + 滑出式证据抽屉）
+├─ tests/        # 自动化单元测试与回归测试套件 (node --test)
+├─ docs/         # 项目文档中心
+│  ├─ 金融AI-HOT开发计划与架构设计.md    (人机共用主蓝图)
+│  ├─ 金融AI-HOT开发计划与架构设计.html  (本全彩排版预览版，含色卡与卡片效果图，Ctrl+P 可导出 PDF)
+│  └─ 历史参考_初版文档/                 (已归档的早期参考 PDF 与旧版排版脚本)
+└─ package.json  # 启动、测试与命令行入口</pre>
+
+      <h2>五、 简历核心竞争力与「边说边做」协作准则</h2>
+      <ul>
+        <li><strong>每步先讲透再编码</strong>：每次开发前说明要解决的问题、核心算法思路与涉及文件；写完立刻跑通自动化单测并告诉你如何在浏览器验看。</li>
+        <li><strong>零门槛随时可演示</strong>：无论是否配置付费大模型 Key，系统均支持真实抓取与高仿真样本流转，面试演示零翻车风险。</li>
+        <li><strong>四大简历硬核亮点</strong>：① 64-bit SimHash 毫秒级转载去重；② Aho-Corasick 自动机混合实体链接；③ 主体硬约束增量事件聚类；④ 字符偏移级防幻觉证据闸门 + B³-F1 量化评估闭环。</li>
+      </ul>
+    </div>
+  </div>
+</body>
+</html>

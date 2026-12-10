@@ -1,0 +1,26 @@
+{
+  "name": "fin-aihot",
+  "version": "4.1.0",
+  "description": "金融 AI HOT v4.1 — 320+ 跨市场公司全景引擎、量化情绪 K 线与事件冲击波、逐字证据链核验、AIGC 内容工坊、GenUI 投研助手与 MCP 协议引擎",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/NidhoggCYQ/fin-aihot.git"
+  },
+  "homepage": "https://github.com/NidhoggCYQ/fin-aihot#readme",
+  "type": "module",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "start": "node --no-warnings app/server.mjs",
+    "dev": "node --no-warnings --watch app/server.mjs",
+    "test": "node --no-warnings --test tests/*.test.mjs",
+    "seed": "node --no-warnings app/cli.mjs seed",
+    "demo": "node --no-warnings app/cli.mjs demo",
+    "collect": "node --no-warnings app/cli.mjs collect",
+    "eval": "node --no-warnings app/cli.mjs eval",
+    "ab": "node --no-warnings app/cli.mjs ab",
+    "mcp": "node --no-warnings app/mcp.mjs"
+  }
+}

@@ -1,0 +1,21 @@
+services:
+  fin-aihot:
+    build: .
+    container_name: fin-aihot
+    restart: unless-stopped
+    ports:
+      - "3210:3210"
+    environment:
+      - FINHOT_HOST=0.0.0.0
+      - FINHOT_PORT=3210
+      - FINHOT_AUTO_DEMO=1
+      # 公开只读演示部署时，将下面设为 1 并设置强管理员密钥：
+      - FINHOT_PUBLIC_READONLY=1
+      - FINHOT_ADMIN_TOKEN=change-me-to-your-secret-token
+      # 可选：填入任意 OpenAI 兼容模型接口（DeepSeek / 阿里百炼 Qwen / 硅基流动 / OpenAI）
+      - LLM_BASE_URL=https://api.deepseek.com/v1
+      - LLM_API_KEY=
+      - LLM_MODEL_FAST=deepseek-chat
+      - LLM_MODEL_MAIN=deepseek-chat
+    volumes:
+      - ./finhot-data:/app/.local

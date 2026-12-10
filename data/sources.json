@@ -1,0 +1,57 @@
+[
+  {
+    "id": "cninfo_announce",
+    "name": "巨潮资讯网 · 沪深北上市公司公告",
+    "market": "CN",
+    "tier": 1,
+    "kind": "announcement",
+    "access_level": "A",
+    "url": "http://www.cninfo.com.cn/new/hisAnnouncement/query",
+    "rate_ms": 3000,
+    "compliance_note": "证监会指定信息披露平台（官方公开）。控制频率 ≥3 秒/次，引用时附原公告链接。"
+  },
+  {
+    "id": "gov_policy",
+    "name": "中国政府网 · 国务院及部委政策库",
+    "market": "CN",
+    "tier": 1,
+    "kind": "policy",
+    "access_level": "A",
+    "url": "https://www.gov.cn/zhengce/zuixin/",
+    "rate_ms": 4000,
+    "compliance_note": "政府公开信息。注明发文机关与日期；征求意见稿须单独标注，不得表述为已生效。"
+  },
+  {
+    "id": "sec_edgar_us",
+    "name": "SEC EDGAR · 美股与中概股重大披露",
+    "market": "US",
+    "tier": 1,
+    "kind": "announcement",
+    "access_level": "A",
+    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent",
+    "rate_ms": 3000,
+    "compliance_note": "美国证监会官方公开披露接口，携带标准 User-Agent 并严格限速。"
+  },
+  {
+    "id": "sina_global_flash",
+    "name": "新浪财经 · 7×24 全球实时财经快讯",
+    "market": "GLOBAL",
+    "tier": 3,
+    "kind": "flash",
+    "access_level": "B",
+    "url": "https://zhibo.sina.com.cn/api/zhibo/feed",
+    "rate_ms": 5000,
+    "compliance_note": "公开财经快讯。仅保留标题、时间、原链接与必要证据片段，对外引用不超过 50 字。"
+  },
+  {
+    "id": "eastmoney_flash",
+    "name": "东方财富 · 7×24 全球市场快讯",
+    "market": "GLOBAL",
+    "tier": 3,
+    "kind": "flash",
+    "access_level": "B",
+    "url": "https://np-weblist.eastmoney.com/comm/web/getFastNewsList",
+    "rate_ms": 5000,
+    "compliance_note": "公开财经快讯。仅用于个人学习与事件聚类验证，附原始出处链接。"
+  }
+]

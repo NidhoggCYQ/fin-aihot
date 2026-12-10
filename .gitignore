@@ -1,0 +1,15 @@
+node_modules/
+.local/
+.env
+.env.*
+!.env.example
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.log
+*.lnk
+.DS_Store
+Thumbs.db
+docs/历史参考_初版文档/
+docs/v3-雪球AI应用研发定制计划.md

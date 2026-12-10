@@ -1,0 +1,20 @@
+[
+  { "code": "earnings_preannounce", "label": "业绩预告/快报", "prior_direction": "uncertain", "default_horizon": "short", "weight": 0.88 },
+  { "code": "periodic_report", "label": "定期财报", "prior_direction": "uncertain", "default_horizon": "short", "weight": 0.82 },
+  { "code": "m_and_a", "label": "并购重组", "prior_direction": "uncertain", "default_horizon": "mid", "weight": 0.90 },
+  { "code": "buyback", "label": "股份回购", "prior_direction": "positive", "default_horizon": "short", "weight": 0.76 },
+  { "code": "holding_change", "label": "增减持变动", "prior_direction": "uncertain", "default_horizon": "short", "weight": 0.72 },
+  { "code": "equity_financing", "label": "股权/债券融资", "prior_direction": "uncertain", "default_horizon": "mid", "weight": 0.75 },
+  { "code": "dividend", "label": "分红派息", "prior_direction": "positive", "default_horizon": "short", "weight": 0.68 },
+  { "code": "regulatory_action", "label": "监管处罚/立案", "prior_direction": "negative", "default_horizon": "mid", "weight": 0.92 },
+  { "code": "inquiry", "label": "监管问询函", "prior_direction": "uncertain", "default_horizon": "short", "weight": 0.74 },
+  { "code": "litigation", "label": "重大诉讼仲裁", "prior_direction": "negative", "default_horizon": "mid", "weight": 0.78 },
+  { "code": "major_contract", "label": "重大合同/中标", "prior_direction": "positive", "default_horizon": "short", "weight": 0.80 },
+  { "code": "product", "label": "技术/产品里程碑", "prior_direction": "positive", "default_horizon": "mid", "weight": 0.84 },
+  { "code": "industry_policy", "label": "产业政策", "prior_direction": "uncertain", "default_horizon": "mid", "weight": 0.90 },
+  { "code": "macro_policy", "label": "货币/财政政策", "prior_direction": "uncertain", "default_horizon": "short", "weight": 0.95 },
+  { "code": "macro_data", "label": "宏观经济数据", "prior_direction": "uncertain", "default_horizon": "intraday", "weight": 0.86 },
+  { "code": "price_move", "label": "大宗/行业价格异动", "prior_direction": "uncertain", "default_horizon": "short", "weight": 0.76 },
+  { "code": "incident", "label": "停产/安全事故", "prior_direction": "negative", "default_horizon": "short", "weight": 0.85 },
+  { "code": "other_corporate", "label": "公司治理与综合动态", "prior_direction": "neutral", "default_horizon": "intraday", "weight": 0.55 }
+]

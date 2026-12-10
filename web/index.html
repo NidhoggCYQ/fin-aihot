@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="dark" data-color-scheme="cn_red_up">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>金融 AI HOT v4.1 · 全息量化终端 &amp; 60fps 全景雷达</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    <link rel="stylesheet" href="/theme.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="topbar-inner">
+        <div class="brand" id="brandHome" title="返回金融量化工作台">
+          <img class="brand-logo" src="/favicon.svg" alt="FH" width="30" height="30" />
+          <div class="brand-copy">
+            <div class="brand-title-row">
+              <span class="brand-name">金融 AI HOT</span>
+              <span class="live-dot" title="系统在线运行"></span>
+            </div>
+            <span class="brand-sub mono">QUANT INTELLIGENCE</span>
+          </div>
+        </div>
+
+        <nav class="nav-tabs" id="topNav" aria-label="主导航">
+          <button class="nav-tab active" data-tab="hot">
+            <span class="nav-zh">工作台</span>
+            <span class="nav-en mono">WORKSPACE</span>
+          </button>
+          <button class="nav-tab" data-tab="radar" title="60fps 量化情绪 K 线 · 360° 全息扫描产业链星云 · 流动桑基图 · 16 赛道热力矩阵">
+            <span class="nav-zh">全景雷达</span>
+            <span class="nav-en mono">RADAR</span>
+          </button>
+          <button class="nav-tab" data-tab="copilot" title="AI 投研助手 (⌘J)">
+            <span class="nav-zh">AI 投研</span>
+            <span class="nav-en mono">COPILOT</span>
+          </button>
+          <button class="nav-tab" data-tab="studio">
+            <span class="nav-zh">内容工坊</span>
+            <span class="nav-en mono">STUDIO</span>
+          </button>
+          <button class="nav-tab" data-tab="watchlist">
+            <span class="nav-zh">观察池</span>
+            <span class="nav-en mono">WATCHLIST</span>
+          </button>
+          <button class="nav-tab" data-tab="console">
+            <span class="nav-zh">控制台</span>
+            <span class="nav-en mono">CONSOLE</span>
+          </button>
+        </nav>
+
+        <div class="topbar-right">
+          <button class="model-badge" id="modelModeBadge" title="当前推理模式，点击前往模型配置">
+            <span class="model-dot"></span>
+            <span id="modelModeText">离线引擎</span>
+          </button>
+          <button class="search-trigger" id="quickSearchBtn" title="打开全局命令面板：事件 / 公司 / 日历 / 指令 (⌘K)">
+            <span>搜索</span>
+            <span class="kbd">⌘K</span>
+          </button>
+          <button class="icon-btn" id="quickCalendarBtn" title="打开跨市场重磅财经日历">
+            <span>📅</span>
+            <span class="btn-label-hide-sm">日历</span>
+          </button>
+          <button class="icon-btn" id="themeToggleBtn" title="切换曜石暗夜 / 暖宣纸亮色" aria-label="切换明暗主题">
+            <span id="themeToggleIcon">☀</span>
+            <span id="themeToggleLabel">宣纸</span>
+          </button>
+          <button class="icon-btn" id="adminLockBtn" style="display:none;">🔒 只读演示</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="page-wrap" id="appRoot">
+      <div class="empty-state">正在初始化 Apple 极光暗黑量化情报工作台…</div>
+    </main>
+
+    <!-- 右侧滑出式事件详情与逐字证据链抽屉（供早报/AI投研/观察池/独立快照复用） -->
+    <div class="drawer-backdrop" id="drawerBackdrop">
+      <aside class="drawer-panel" id="drawerPanel" role="dialog" aria-label="事件详情与证据链"></aside>
+    </div>
+
+    <!-- Apple Spotlight 全局命令面板 (⌘K / Ctrl+K) -->
+    <div class="spotlight-backdrop" id="spotlightBackdrop" aria-hidden="true">
+      <div class="spotlight-dialog" id="spotlightDialog" role="dialog" aria-modal="true" aria-label="全局命令面板">
+        <div class="spotlight-input-wrap">
+          <span class="spotlight-icon" aria-hidden="true">⌘</span>
+          <input
+            type="text"
+            class="spotlight-input"
+            id="spotlightInput"
+            placeholder="搜索热点事件、320+ 公司/赛道档案、财经日历或输入快捷指令…"
+            autocomplete="off"
+            spellcheck="false"
+          />
+          <button type="button" class="spotlight-esc-btn mono" id="spotlightCloseBtn">ESC</button>
+        </div>
+        <div class="spotlight-body" id="spotlightBody"></div>
+        <div class="spotlight-footer mono">
+          <span>↑ ↓ 选择</span>
+          <span>↵ 执行</span>
+          <span>ESC 关闭</span>
+          <span class="spotlight-footer-right">Apple Spotlight · Fin-AIHOT v4.1</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 跨市场重磅财经日历弹窗 (Catalyst Calendar) -->
+    <div class="modal-backdrop calendar-backdrop" id="calendarBackdrop" style="display:none;" aria-hidden="true">
+      <div class="modal-card modal-card-lg" id="calendarDialog" role="dialog" aria-modal="true" aria-label="跨市场重磅财经日历"></div>
+    </div>
+
+    <div class="toast" id="toastBar"></div>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

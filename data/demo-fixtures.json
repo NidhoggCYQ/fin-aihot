@@ -1,0 +1,222 @@
+[
+  {
+    "source_id": "cninfo_announce",
+    "external_id": "cninfo_catl_2026_perf",
+    "url": "http://www.cninfo.com.cn/new/disclosure/detail?announcementId=catl202601&utm_source=demo",
+    "title": "宁德时代(300750)：2026年度业绩预告，归母净利润同比预增22%至28%",
+    "body": "宁德时代新能源科技股份有限公司（证券代码：300750）发布2026年度业绩预告公告。公司预计2026年度实现归属于上市公司股东的净利润520.00亿元至550.00亿元，同比增长22%至28%；扣除非经常性损益后的净利润预计为490.00亿元至518.00亿元。业绩增长主要系全球储能电池与海外新能源乘用车动力电池订单放量，以及神行超充电池占比提升带动毛利率改善所致。",
+    "hours_ago": 3.5,
+    "market": "CN",
+    "tier": 1,
+    "content_level": "full"
+  },
+  {
+    "source_id": "sina_global_flash",
+    "external_id": "sina_catl_flash_01",
+    "url": "https://finance.sina.com.cn/7x24/catl_2026_01.html?from=app",
+    "title": "宁德时代发布2026年度业绩预告，预计净利润520亿至550亿元",
+    "body": "【宁德时代发布2026年度业绩预告】宁德时代晚间公告称，预计2026年度实现归属于上市公司股东的净利润520.00亿元至550.00亿元，同比增长22%至28%。公告指出，全球储能电池及海外动力电池订单放量、高毛利神行超充电池占比提升是业绩增长的核心驱动力。",
+    "hours_ago": 3.2,
+    "market": "CN",
+    "tier": 3,
+    "content_level": "excerpt"
+  },
+  {
+    "source_id": "eastmoney_flash",
+    "external_id": "em_catl_reprint_01",
+    "url": "https://finance.eastmoney.com/a/catl_2026_reprint.html?spm=1001",
+    "title": "宁德时代2026年业绩预告：净利预计520亿元至550亿元",
+    "body": "【宁德时代发布2026年度业绩预告】宁德时代晚间公告称，预计2026年度实现归属于上市公司股东的净利润520.00亿元至550.00亿元，同比增长22%至28%。公告指出，全球储能电池及海外动力电池订单放量、高毛利神行超充电池占比提升是业绩增长的核心驱动力。",
+    "hours_ago": 3.1,
+    "market": "CN",
+    "tier": 3,
+    "content_level": "excerpt"
+  },
+  {
+    "source_id": "cninfo_announce",
+    "external_id": "cninfo_byd_2026_perf",
+    "url": "http://www.cninfo.com.cn/new/disclosure/detail?announcementId=byd202601",
+    "title": "比亚迪(002594)：2026年度业绩预告，净利润同比预增30%至38%",
+    "body": "比亚迪股份有限公司（证券代码：002594）发布2026年度业绩预告公告。公司预计2026年度实现归属于上市公司股东的净利润465.00亿元至495.00亿元，同比增长30%至38%。报告期内，新能源汽车海外出口销量突破75万辆，高端品牌销量占比持续提升，规模效应与垂直整合优势显著增强盈利能力。",
+    "hours_ago": 4.2,
+    "market": "CN",
+    "tier": 1,
+    "content_level": "full"
+  },
+  {
+    "source_id": "eastmoney_flash",
+    "external_id": "em_byd_flash_01",
+    "url": "https://finance.eastmoney.com/a/byd_2026_01.html",
+    "title": "比亚迪预计2026年净利润465亿元至495亿元，海外出口破75万辆",
+    "body": "比亚迪发布2026年度业绩预告，预计归母净利润达到465.00亿元至495.00亿元，同比增长30%至38%。公司表示海外新能源汽车出口销量突破75万辆，高端车型放量带动单车盈利稳步提升。",
+    "hours_ago": 4.0,
+    "market": "CN",
+    "tier": 3,
+    "content_level": "excerpt"
+  },
+  {
+    "source_id": "sec_edgar_us",
+    "external_id": "sec_nvda_8k_2026",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/nvda-2026-8k.htm",
+    "title": "英伟达(NVDA)披露最新季报：数据中心营收同比增长68%达382亿美元",
+    "body": "英伟达（NVIDIA，股票代码 NVDA.US）向美国证监会 SEC 提交 8-K 重大事项与季报披露文件。本财季实现总营收425.00亿美元，其中数据中心AI算力芯片业务营收达到382.00亿美元，同比增长68%，毛利率维持在74.6%。公司表示新一代 Blackwell Ultra 架构加速卡已进入大规模量产交付周期，云服务商资本开支需求保持强劲。",
+    "hours_ago": 2.4,
+    "market": "US",
+    "tier": 1,
+    "content_level": "full"
+  },
+  {
+    "source_id": "sina_global_flash",
+    "external_id": "sina_nvda_01",
+    "url": "https://finance.sina.com.cn/7x24/nvda_q3_2026.html",
+    "title": "英伟达季度数据中心营收382亿美元超预期，Blackwell Ultra大规模交付",
+    "body": "英伟达最新季报显示总营收425.00亿美元，数据中心业务营收382.00亿美元，同比大增68%，毛利率74.6%。新一代AI算力芯片架构进入规模交付，产业链算力板块受关注。",
+    "hours_ago": 2.1,
+    "market": "US",
+    "tier": 3,
+    "content_level": "excerpt"
+  },
+  {
+    "source_id": "gov_policy",
+    "external_id": "gov_pv_policy_2026",
+    "url": "https://www.gov.cn/zhengce/zuixin/2026-12/pv_regulation.htm",
+    "title": "工信部发布《光伏制造行业规范条件（2026年修订征求意见稿）》提高新建产能能耗门槛",
+    "body": "工业和信息化部公开征求对《光伏制造行业规范条件（2026年修订征求意见稿）》的意见。文件提出引导光伏企业减少单纯扩大产能的光伏制造项目，新建和改扩建光伏制造项目最低资本金比例由20%提高至30%，并对多晶硅与电池组件环节提出更严格的电耗与转换效率指标要求。当前文件处于征求意见稿阶段。",
+    "hours_ago": 5.5,
+    "market": "CN",
+    "tier": 1,
+    "content_level": "full"
+  },
+  {
+    "source_id": "eastmoney_flash",
+    "external_id": "em_pv_policy_01",
+    "url": "https://finance.eastmoney.com/a/pv_policy_2026.html",
+    "title": "工信部拟修订光伏制造规范条件：新建光伏项目最低资本金比例提至30%",
+    "body": "工信部就《光伏制造行业规范条件（2026年修订征求意见稿）》公开征求意见，明确新建和改扩建光伏制造项目最低资本金比例提高至30%，遏制低水平重复扩产，利好隆基绿能等光伏设备龙头供给侧出清。",
+    "hours_ago": 5.2,
+    "market": "CN",
+    "tier": 3,
+    "content_level": "excerpt"
+  },
+  {
+    "source_id": "sina_global_flash",
+    "external_id": "sina_fed_fomc_01",
+    "url": "https://finance.sina.com.cn/7x24/fed_fomc_2026.html",
+    "title": "美联储宣布维持联邦基金利率目标区间在3.75%-4.00%不变，释放温和宽松信号",
+    "body": "美联储 FOMC 货币政策委员会宣布维持联邦基金利率目标区间在3.75%至4.00%不变，符合市场一致预期。政策声明称美国核心通胀正温和向2%目标回落，点阵图暗示明年仍有50个基点降息空间，全球权益资产与美债收益率短线波动。",
+    "hours_ago": 6.8,
+    "market": "US",
+    "tier": 3,
+    "content_level": "excerpt"
+  },
+  {
+    "source_id": "eastmoney_flash",
+    "external_id": "em_fed_fomc_02",
+    "url": "https://finance.eastmoney.com/a/fed_fomc_2026.html",
+    "title": "美联储按兵不动维持利率在3.75%-4.00%，点阵图指向明年降息50个基点",
+    "body": "美联储结束议息会议，维持联邦基金利率目标区间在3.75%至4.00%不变。声明指出核心通胀继续向2%目标靠拢，官员中值预测明年累计降息50个基点。",
+    "hours_ago": 6.6,
+    "market": "US",
+    "tier": 3,
+    "content_level": "excerpt"
+  },
+  {
+    "source_id": "gov_policy",
+    "external_id": "pboc_omo_2026",
+    "url": "https://www.gov.cn/zhengce/zuixin/2026-12/pboc_liquidity.htm",
+    "title": "中国人民银行开展3500亿元7天期逆回购操作，保持银行体系流动性充裕",
+    "body": "中国人民银行公告，为维护月末及年末银行体系流动性合理充裕，今日以固定利率、数量招标方式开展了3500亿元7天期逆回购操作，操作利率维持1.40%不变。当日有1200亿元逆回购到期，实现净投放2300亿元。",
+    "hours_ago": 1.8,
+    "market": "CN",
+    "tier": 1,
+    "content_level": "full"
+  },
+  {
+    "source_id": "cninfo_announce",
+    "external_id": "cninfo_moutai_buyback_2026",
+    "url": "http://www.cninfo.com.cn/new/disclosure/detail?announcementId=moutai_buyback2026",
+    "title": "贵州茅台(600519)：拟以30亿元至60亿元自有资金回购股份并全部注销",
+    "body": "贵州茅台酒股份有限公司（证券代码：600519）发布关于以集中竞价交易方式回购公司股份方案的公告。公司拟使用自有资金30.00亿元至60.00亿元回购股份，回购价格上限为1750.00元/股，所回购股份将全部用于注销并减少公司注册资本，以持续提升每股收益与股东回报。",
+    "hours_ago": 4.9,
+    "market": "CN",
+    "tier": 1,
+    "content_level": "full"
+  },
+  {
+    "source_id": "sina_global_flash",
+    "external_id": "sina_moutai_buyback_01",
+    "url": "https://finance.sina.com.cn/7x24/moutai_buyback.html",
+    "title": "贵州茅台拟斥资30亿元-60亿元回购股份用于注销",
+    "body": "贵州茅台公告称，拟使用自有资金30.00亿元至60.00亿元通过集中竞价交易方式回购公司股份，回购价格上限1750.00元/股，本次回购股份将全部注销并减少注册资本。",
+    "hours_ago": 4.7,
+    "market": "CN",
+    "tier": 3,
+    "content_level": "excerpt"
+  },
+  {
+    "source_id": "sina_global_flash",
+    "external_id": "sina_tencent_buyback_01",
+    "url": "https://finance.sina.com.cn/7x24/tencent_ai_cloud.html",
+    "title": "腾讯控股(00700.HK)本季度回购金额达280亿港元，AI云与视频号广告双双提速",
+    "body": "腾讯控股（00700.HK）最新披露数据显示，本季度累计回购股份金额达280.00亿港元，持续兑现年度千亿港元回购计划；同时混元大模型在微信搜索与广告精准投放场景落地，推动网络广告业务同比增长19%。",
+    "hours_ago": 2.9,
+    "market": "HK",
+    "tier": 3,
+    "content_level": "excerpt"
+  },
+  {
+    "source_id": "cninfo_announce",
+    "external_id": "cninfo_smic_capex_2026",
+    "url": "http://www.cninfo.com.cn/new/disclosure/detail?announcementId=smic2026_q4",
+    "title": "中芯国际(688981)：28纳米及以上成熟制程产能利用率回升至91.5%",
+    "body": "中芯国际集成电路制造有限公司（证券代码：688981）发布季度经营情况说明公告。报告期内公司整体晶圆产能利用率环比提升4.2个百分点至91.5%，月产能折合8英寸标准逻辑晶圆增至94.8万片，本土消费电子与汽车芯片客户补库需求持续回暖。",
+    "hours_ago": 3.8,
+    "market": "CN",
+    "tier": 1,
+    "content_level": "full"
+  },
+  {
+    "source_id": "cninfo_announce",
+    "external_id": "cninfo_hengrui_fda_2026",
+    "url": "http://www.cninfo.com.cn/new/disclosure/detail?announcementId=hengrui_nda2026",
+    "title": "恒瑞医药(600276)：自主研发ADC创新药获国家药监局批准上市",
+    "body": "江苏恒瑞医药股份有限公司（证券代码：600276）公告，公司自主研发的注射用SHR-A1811（靶向HER2的ADC创新药）正式获得国家药品监督管理局批准上市，用于治疗既往接受过系统治疗的晚期实体瘤患者。截至目前该项目累计研发投入约14.20亿元。",
+    "hours_ago": 5.9,
+    "market": "CN",
+    "tier": 1,
+    "content_level": "full"
+  },
+  {
+    "source_id": "cninfo_announce",
+    "external_id": "cninfo_csrc_warning_2026",
+    "url": "http://www.cninfo.com.cn/new/disclosure/detail?announcementId=csrc_case_2026",
+    "title": "中国证监会就某信息技术公司涉嫌信息披露违法违规下发立案告知书",
+    "body": "中国证监会公布监管执法通报，因涉嫌定期报告财务数据存在虚假记载及未按规定及时披露重大关联交易，中国证监会决定对涉事上市公司正式立案调查。监管部门重申对财务造假“零容忍”立场，依法从严追责。",
+    "hours_ago": 4.4,
+    "market": "CN",
+    "tier": 1,
+    "content_level": "full"
+  },
+  {
+    "source_id": "sina_global_flash",
+    "external_id": "sina_xiaomi_ev_2026",
+    "url": "https://finance.sina.com.cn/7x24/xiaomi_ev_delivery.html",
+    "title": "小米集团(01810.HK)汽车业务单月交付量首次突破3.2万辆，二期工厂产能爬坡顺利",
+    "body": "小米集团公布最新交付战报，旗下智能电动汽车单月交付量首次突破3.20万辆，环比增长18.5%，累计锁单量再创历史新高。公司同时表示二期制造工厂产能爬坡进度超预期，全年交付目标有望提前达成。",
+    "hours_ago": 1.3,
+    "market": "HK",
+    "tier": 3,
+    "content_level": "excerpt"
+  },
+  {
+    "source_id": "eastmoney_flash",
+    "external_id": "em_nonfin_ad_noise",
+    "url": "https://finance.eastmoney.com/a/lifestyle_promo_noise.html",
+    "title": "周末旅游攻略：冬季滑雪装备选购指南与打卡景点推荐",
+    "body": "随着冬季来临，各大滑雪场陆续开板。本文为大家盘点热门滑雪胜地穿搭建议、防寒保暖攻略以及家庭亲子自驾游打卡路线推荐，附赠酒店优惠券领取方式。",
+    "hours_ago": 2.0,
+    "market": "CN",
+    "tier": 3,
+    "content_level": "excerpt"
+  }
+]
